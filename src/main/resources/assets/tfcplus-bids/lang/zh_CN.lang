@@ -34,14 +34,16 @@ tile.WoodPile.name=原木垛
 
 tile.NewFirepit.name=火堆
 
-tile.DryingRack.name=晒衣架
+tile.DryingRack.name=晾干架
+tile.DryingRackSide.name=晾干架(侧面)
+tile.DryingRackCover.name=晾干架(遮盖)
 
 tile.ChoppingBlock.name=柴墩
 tile.ChoppingBlock2.name=柴墩
 tile.ChoppingBlock3.name=柴墩
 
 tile.WattleTrapDoor.name=编条活板门
-tile.WattleTrapDoorCover.name=茅草陷阱
+tile.WattleTrapDoorCover.name=带盖编条活板门
 tile.WattleGate.name=编条门
 
 tile.SaddleQuernBaseSed.name=手推磨
@@ -114,7 +116,7 @@ tile.RoughStoneTileMM.Slate.name=粗糙板岩岩片砖块
 tile.RoughStoneTileMM.Phyllite.name=粗糙千枚岩岩片砖块
 tile.RoughStoneTileMM.Schist.name=粗糙片岩岩片砖块
 tile.RoughStoneTileMM.Gneiss.name=粗糙片麻岩岩片砖块
-tile.RoughStoneTileMM.Marble.name=粗糙花岗岩砖块
+tile.RoughStoneTileMM.Marble.name=粗糙大理石岩片砖块
 
 tile.RoughStoneBrickFenceMM.Quartzite.name=粗糙硅岩砖栅栏
 tile.RoughStoneBrickFenceMM.Slate.name=粗糙板岩砖栅栏
@@ -128,7 +130,7 @@ tile.RoughStoneTileFenceMM.Slate.name=粗糙板岩岩片栅栏
 tile.RoughStoneTileFenceMM.Phyllite.name=粗糙千枚岩岩片栅栏
 tile.RoughStoneTileFenceMM.Schist.name=粗糙片岩岩片栅栏
 tile.RoughStoneTileFenceMM.Gneiss.name=粗糙片麻岩岩片栅栏
-tile.RoughStoneTileFenceMM.Marble.name=粗糙大理石砖栅栏
+tile.RoughStoneTileFenceMM.Marble.name=粗糙大理石岩片栅栏
 
 tile.RoughStoneIgIn.Granite.name=粗糙花岗岩
 tile.RoughStoneIgIn.Diorite.name=粗糙闪长岩
@@ -280,7 +282,7 @@ tile.Palisade.Spruce.name=云杉木栅栏
 tile.Palisade.Sycamore.name=悬铃木栅栏
 tile.Palisade.White Cedar.name=北美香柏木栅栏
 tile.Palisade.White Elm.name=榆木栅栏
-tile.Palisade.Willow.name=杨柳木栅栏
+tile.Palisade.Willow.name=柳木栅栏
 tile.Palisade2.Acacia.name=金合欢木栅栏
 tile.Palisade2.Baobab.name=猴面包木栅栏
 tile.Palisade2.Bamboo.name=竹栅栏
@@ -317,9 +319,9 @@ tile.UnfinishedAnvil.Rose Gold.name=玫瑰金砧(未完成)
 tile.UnfinishedAnvil.Bismuth Bronze.name=铋青铜砧(未完成)
 tile.UnfinishedAnvil.Black Bronze.name=黑青铜砧(未完成)
 
-tile.CookingPot.Clay.name=黏土烹饪锅
+tile.CookingPot.Clay.name=粘土烹饪锅
 tile.CookingPot.Ceramic.name=陶瓷烹饪锅
-tile.CookingPotLid.Clay.name=黏土锅盖
+tile.CookingPotLid.Clay.name=粘土锅盖
 tile.CookingPotLid.Ceramic.name=陶瓷锅盖
 tile.CookingPrep.name=厨台
 
@@ -344,6 +346,17 @@ tile.StrawNest.name=草窝
 tile.SoakingSurface.name=浸泡台
 
 tile.DryingSurface.name=晾干台
+
+tile.MoreGrass.Nettle.name=荨麻
+
+tile.BrackenFern.name=蕨草
+
+tile.WoodenPeg.name=木桩
+
+tile.DryingPegs.name=钉地晾晒
+
+tile.HideCookingPit.name=兽皮烹饪坑
+tile.ClayCookingPit.name=粘土烹饪坑
 
 item.Ore Bit.Bismuthinite.name=辉铋矿碎片
 item.Ore Bit.Cassiterite.name=锡精矿碎片
@@ -700,22 +713,22 @@ item.Birch Bark Cup.OrangeBrandy.name=桦树皮杯(橙子白兰地)
 item.Birch Bark Cup.LemonBrandy.name=桦树皮杯(柠檬白兰地)
 item.Birch Bark Cup.Tequila.name=桦树皮杯(烈龙舌兰酒)
 
-item.Glass Bottle.OliveOil.name=瓶装橄榄油
-item.Glass Bottle.Vinegar.name=瓶装醋
-item.Glass Bottle.SaltWater.name=瓶装盐水
-item.Glass Bottle.Brine.name=瓶装卤水
-item.Glass Bottle.Honey.name=瓶装蜂蜜
-item.Glass Bottle.HoneyWater.name=瓶装蜂蜜水
-item.Glass Bottle.MilkVinegar.name=瓶装奶醋
-item.Glass Bottle.FishOil.name=瓶装鱼油
-item.Glass Bottle.OilyFishWater.name=瓶装鱼糜
-item.Glass Bottle.GoatMilk.name=瓶装羊奶
-item.Glass Bottle.SkimmedMilk.name=瓶装脱脂奶
-item.Glass Bottle.Cream.name=瓶装奶油
-item.Glass Bottle.WeakWoodAshLye.name=瓶装弱草木灰碱液
-item.Glass Bottle.WoodAshLye.name=瓶装草木灰碱液
-item.Glass Bottle.SoapyWater.name=瓶装肥皂水
-item.Glass Bottle.FlaxSeedOil.name=瓶装亚麻籽油
+item.Glass Bottle.OliveOil.name=玻璃瓶(橄榄油)
+item.Glass Bottle.Vinegar.name=玻璃瓶(醋)
+item.Glass Bottle.SaltWater.name=玻璃瓶(盐水)
+item.Glass Bottle.Brine.name=玻璃瓶(卤水)
+item.Glass Bottle.Honey.name=玻璃瓶(蜂蜜)
+item.Glass Bottle.HoneyWater.name=玻璃瓶(蜂蜜水)
+item.Glass Bottle.MilkVinegar.name=玻璃瓶(奶醋)
+item.Glass Bottle.FishOil.name=玻璃瓶(鱼油)
+item.Glass Bottle.OilyFishWater.name=玻璃瓶(鱼糜)
+item.Glass Bottle.GoatMilk.name=玻璃瓶(羊奶)
+item.Glass Bottle.SkimmedMilk.name=玻璃瓶(脱脂奶)
+item.Glass Bottle.Cream.name=玻璃瓶(奶油)
+item.Glass Bottle.WeakWoodAshLye.name=玻璃瓶(弱草木灰碱液)
+item.Glass Bottle.WoodAshLye.name=玻璃瓶(草木灰碱液)
+item.Glass Bottle.SoapyWater.name=玻璃瓶(肥皂水)
+item.Glass Bottle.FlaxSeedOil.name=玻璃瓶(亚麻籽油)
 
 item.Waterskin.Cream.name=皮革水袋(奶油)
 
@@ -724,6 +737,7 @@ item.Pottery Jug.OliveOil.name=陶瓷壶(橄榄油)
 item.Pottery Jug.FishOil.name=陶瓷壶(鱼油)
 item.Pottery Jug.GoatMilk.name=陶瓷壶(羊奶)
 item.Pottery Jug.SkimmedMilk.name=陶瓷壶(脱脂奶)
+item.Pottery Jug.FlaxSeedOil.name=陶瓷壶(亚麻籽油)
 
 item.Bowl Vinegar.PotteryBowl.name=陶瓷碗(醋)
 item.Bowl Vinegar.Bowl.name=碗(醋)
@@ -746,7 +760,7 @@ item.Wooden Bucket.MilkVinegar.name=木桶(奶醋)
 item.Wooden Bucket.OilyFishWater.name=木桶(鱼糜)
 item.Wooden Bucket.GoatMilk.name=木桶(羊奶)
 
-item.Large Bowl.Clay.name=大黏土碗
+item.Large Bowl.Clay.name=大粘土碗
 item.Large Bowl.Ceramic.name=大陶瓷碗
 
 item.Large Bowl.FreshWater.Pottery.name=大陶瓷碗(淡水)
@@ -798,10 +812,11 @@ item.IgIn Hand Axe.name=石手斧
 item.Sed Hand Axe.name=石手斧
 item.IgEx Hand Axe.name=石手斧
 item.MM Hand Axe.name=石手斧
+item.Flint Hand Axe.name=燧石手斧
 
 item.Hardened Wooden Spear.name=硬化木矛
 
-item.Mold Adze.Clay.name=黏土锛头模具
+item.Mold Adze.Clay.name=粘土锛头模具
 item.Mold Adze.Ceramic.name=锛头模具
 item.Mold Adze.Copper.name=锛头模具(铜)
 item.Mold Adze.Bronze.name=锛头模具(青铜)
@@ -820,7 +835,7 @@ item.Bismuth Bronze Adze.name=铋青铜锛
 item.Black Bronze Adze.name=黑青铜锛
 item.Wrought Iron Adze.name=锻铁锛
 
-item.Mold Drill.Clay.name=黏土钻头模具
+item.Mold Drill.Clay.name=粘土钻头模具
 item.Mold Drill.Ceramic.name=钻头模具
 item.Mold Drill.Copper.name=钻头模具(铜)
 item.Mold Drill.Bronze.name=钻头模具(青铜)
@@ -1197,7 +1212,6 @@ item.Shaft.Limba.name=榄仁木杆
 
 item.Small Stick Bundle.name=小捆木棍
 item.Tied Stick Bundle.name=捆扎木棍
-item.Kindling.name=茅草火种
 
 item.Bark Fibre.name=树皮纤维
 item.Bark Fibre Coarse.name=粗树皮纤维
@@ -1207,19 +1221,18 @@ item.Bark Fibre Strip.Fresh.name=树皮纤维条
 item.Bark Fibre Strip.Cured.name=风干树皮纤维条
 item.Flat Bark Fibre.name=树皮纤维
 
-item.Bark Cordage.name=树皮绳
-item.Bark Fibre Kindling.name=树皮纤维火种
+item.Bark Cordage.name=树皮线
 
 item.Sisal Fibre Rinsed.name=漂洗剑麻纤维
 item.Sisal Fibre Coarse.name=粗剑麻纤维
 item.Sisal Fibre Refined.name=精炼剑麻纤维
-item.Sisal Twine.name=剑麻绳
+item.Sisal Twine.name=剑麻线
 
 item.Jute Stalk.name=黄麻茎
 item.Jute Stalk Retted.name=沤制黄麻茎
 item.Jute Fibre Coarse.name=粗黄麻纤维
 item.Jute Fibre Refined.name=精炼黄麻纤维
-item.Jute Twine.name=黄麻绳
+item.Jute Twine.name=黄麻线
 
 item.Flax Stalk.name=亚麻茎
 item.Flax Stalk Retted.name=沤制亚麻茎
@@ -1239,6 +1252,14 @@ item.Wool Dried.name=干燥的羊毛
 item.Wool Fibre Coarse.name=粗羊毛纤维
 item.Wool Fibre Refined.name=精炼羊毛纤维
 
+item.Nettle.name=荨麻
+item.Nettle Stalk.name=荨麻茎
+item.Nettle Stalk Retted.name=沤制荨麻茎
+item.Nettle Fibre.name=荨麻纤维
+item.Nettle Fibre Coarse.name=粗荨麻纤维
+item.Nettle Fibre Refined.name=精炼荨麻纤维
+item.Nettle Twine.name=荨麻线
+
 item.Flat Birch Bark.name=桦树皮片
 item.Birch Bark Sheet.name=桦树皮片
 item.Strap.Birch Bark.name=桦树皮条
@@ -1248,13 +1269,21 @@ item.Cup Piece.Birch Bark.name=桦树皮杯片
 item.Birch Bark Bag.name=桦树皮包
 item.Birch Bark Cup Unfinished.name=桦树皮杯(未完成)
 item.Birch Bark Shoes.name=桦树皮鞋
-item.Birch Bark Kindling.name=桦树皮火种
+
+item.Tow.Flax.name=亚麻短纤维
+item.Tow.Jute.name=黄麻短纤维
 
 item.Coat Front.Leather.name=皮革大衣正面
 item.Coat Back.Leather.name=皮革大衣背面
 item.Leather Coat.name=皮革大衣
 
-item.More Hide.Tiny.name=微块兽皮
+item.More Hide.VerySmallHide.name=微块兽皮
+item.More Hide.HideScrap.name=兽皮碎片
+item.More Hide.RuinedHideScrap.name=损毁的兽皮碎片
+
+item.Hide Vessel.Empty.name=湿润的生皮包
+item.Hide Vessel.Ruined.name=损毁的生皮包
+item.Hide Vessel.FreshWater.name=生皮包(淡水)
 
 item.More Powder.Sawdust.name=锯末
 
@@ -1317,6 +1346,16 @@ item.Butter.name=黄油
 
 item.Bamboo Shoot.name=竹笋
 
+item.Fern Rhizome.name=蕨根
+item.Fern Rhizome Crushed.name=碎蕨根
+item.Fern Dough.name=蕨根面团
+item.Fern Flour.name=蕨根粉
+item.Fern Cake.name=蕨根饼
+
+item.Potato Dough.name=马铃薯面团
+item.Potato Flour.name=马铃薯粉
+item.Potato Flatbread.name=马铃薯饼
+
 item.Flax Seeds.name=亚麻籽
 
 item.Plug And Feather.Wood.name=楔子(木)
@@ -1371,8 +1410,8 @@ item.Whorl.Stone.name=石纺锤轮
 
 item.Spindle.name=纺锤
 
-item.Thorn Bunch.name=刺果
-item.Thorn Card.name=刺果梳理板
+item.Thorn Bunch.name=刺
+item.Thorn Card.name=尖刺梳理板
 
 item.Bone Heckle.name=骨梳麻器
 
@@ -1389,6 +1428,84 @@ item.Soap.name=肥皂
 item.Uncured Soap.name=未固化肥皂
 
 item.Drying Mud Brick.name=风干泥砖
+
+item.Wooden Flail.name=木连枷
+
+item.Firestarter Fire Plow.name=起火器
+item.Firestarter Hand Drill.name=手钻
+item.Firestarter Bow Drill.name=弓钻
+item.Fire Board.name=取火板
+
+item.Tinder.Straw.name=茅草引火物
+item.Tinder.Birch Bark.name=桦树皮引火物
+item.Tinder.Bast.name=韧皮引火物
+item.Tinder.Flax.name=亚麻引火物
+item.Tinder.Jute.name=黄麻引火物
+item.Tinder.Sisal.name=剑麻引火物
+item.Tinder.Cotton.name=棉花引火物
+item.Tinder.Wool.name=羊毛引火物
+
+item.Skin.name=毛皮
+item.Skin.sheepTFC.name=羊皮
+item.Skin.sheepTFC.sheared.name=剪毛羊皮
+item.Skin.cowTFC.name=牛皮
+item.Skin.buffaloTFC.name=水牛皮
+item.Skin.aurochsTFC.name=原牛皮
+item.Skin.goatTFC.name=山羊皮
+item.Skin.horseTFC.name=马皮
+item.Skin.donkeyTFC.name=驴皮
+item.Skin.muleTFC.name=骡皮
+item.Skin.zebraTFC.name=斑马皮
+item.Skin.wildHorseTFC.name=野马皮
+item.Skin.wildAssTFC.name=野驴皮
+item.Skin.pigTFC.name=猪皮
+item.Skin.peccaryTFC.name=西貒皮
+item.Skin.warthogTFC.name=疣猪皮
+item.Skin.boarTFC.name=野猪皮
+item.Skin.bighornsheepTFC.name=大角羊皮
+item.Skin.mouflonTFC.name=欧洲盘羊羊皮
+item.Skin.bisonTFC.name=野牛皮
+item.Skin.deerTFC.name=鹿皮
+item.Skin.ibexTFC.name=北山羊皮
+item.Skin.wolfTFC.name=狼皮
+item.Skin.bearTFC.name=熊皮
+item.Rawhide.name=生皮
+item.Leather.name=皮革
+
+item.Digging Stick.name=掘土棒
+item.Hardened Digging Stick.name=硬化掘土棒
+
+item.Wooden Shovel.name=木铲
+item.Hardened Wooden Shovel.name=硬化木铲
+
+item.Bone Smoother.name=骨磨光器
+
+item.Antler.Deer.name=鹿角
+
+item.Flint Core.name=燧石芯
+item.Flint Flake.name=燧石片
+item.Bone Pressure Flaker.name=骨质压剥器
+item.Antler Billet.name=鹿角软锤
+
+item.Flint Knife Blade.name=燧石刀刃
+
+item.Flint Knife.name=燧石刀
+
+item.Heating Stone.Cold.name=加热石
+item.Heating Stone.Hot.name=灼热的加热石
+
+item.Solidified Pitch.name=凝固沥青
+
+item.Wax.name=蜡
+
+item.Glue.Hide.name=兽皮胶
+item.Glue.Pitch.name=沥青胶
+
+item.Unfinished Composite Bow.Extended.name=未完成的复合弓(已装角条)
+item.Unfinished Composite Bow.Glued.name=未完成的复合弓(已涂胶)
+item.Unfinished Composite Bow.Tied.name=未完成的复合弓(已缠筋)
+
+entity.PegLeashKnot.name=拴绳结
 
 fluid.FishOil=鱼油
 fluid.OilyFishWater=鱼糜
@@ -1411,6 +1528,9 @@ fluid.Soap=肥皂
 fluid.UncuredSoap=未固化肥皂
 fluid.SoapyWater=肥皂水
 fluid.FlaxSeedOil=亚麻籽油
+fluid.FernStarch=蕨根淀粉
+fluid.HideGlue=兽皮胶
+fluid.PitchGlue=沥青胶
 
 itemGroup.Bids.Default=Bids and Pieces
 itemGroup.Bids.Foodstuffs=Bids and Pieces - 食品
@@ -1422,6 +1542,14 @@ infusion.steamed.name=(蒸)
 
 word.steamed=蒸
 word.boiled=煮
+word.fleshed=去肉
+word.clean=洗净
+word.preserved=熏制
+word.prepared=预处理
+word.dehaired=脱毛
+word.tanned=鞣制
+word.cured=风干
+word.worked=光滑
 
 cookingMixture.bean=豆类混合食材
 cookingMixture.beanWater=豆类(水)混合食材
@@ -1450,13 +1578,11 @@ cookingMixture.omelet=煎蛋卷
 gui.ShowHelp=§8帮助: (按住 §fShift§8)
 gui.Help=帮助:
 gui.Help.Drill=§b右键§7原生石头进行采石.
-gui.Help.Drill2=快捷栏中需要有木棍.
+gui.Help.Drill2=快捷栏中需要§e楔子§7.
 gui.Help.Adze=按住§fShift §7同时§b右键§7方块开始雕刻.
 gui.Help.Adze2=按住§fShift §7同时§b右键§7方块来解锁或锁定雕刻状态.
 gui.Help.Adze3=§b右键§7方块进行雕刻.
 gui.Help.BastFibreStrip=至少手持5个§b右键§7进行编织.
-gui.Help.Kindling=§b右键 §7放置火堆.
-gui.Help.Kindling2=地上要扔两个石子.
 gui.Help.Pottery=潜行时§b右击§7以放置物品.
 gui.Help.CookingPot=§b右击§7方块以放置.
 gui.Help.CookingPotLid=§b右击§7方块以放置.
@@ -1509,6 +1635,21 @@ gui.Help.Textile.WeavingBurlap=使用§e织布机§7织成粗麻布.
 gui.Help.Textile.WeavingCloth=使用§e织布机§7织成布料.
 gui.Help.Textile.Twisting=使用§e制绳器§7扭成绳子.
 gui.Help.Woodworking=§b右键§7加工材料.
+gui.Help.Skin.Knap=§b右键§7切割，需要背包中有刀.
+gui.Help.Skin.Stage.Fresh=在台面上用§e刀§7刮除残留的血肉和脂肪.
+gui.Help.Skin.Stage.Fleshed=浸入§e淡水§7中清洗.
+gui.Help.Skin.Stage.Clean=挂在§e火堆上方的晾干架§7上熏制防腐.
+gui.Help.Skin.Stage.Clean2=浸入§e石灰§7或§e碱液§7中预处理以便脱毛.
+gui.Help.Skin.Stage.Preserved=浸入§e淡水§7继续加工.
+gui.Help.Skin.Stage.Prepared=在台面上用§e刀§7去除毛发.
+gui.Help.Skin.Stage.Dehaired=放在§e晾干架§7上晾干制成生皮.
+gui.Help.Skin.Stage.Dehaired2=浸入§e鞣酸§7中鞣制皮革.
+gui.Help.Skin.Stage.Tanned=放在§e晾干架§7上开始制革.
+gui.Help.Skin.Stage.Dried=在台面上用§e骨磨光器§7抛光.
+gui.Help.Skin.Stage.Worked=再次放在§e晾干架§7上晾干完成制革.
+gui.Help.HideBag=或潜行时§b右键§7液体方块将其装满.
+gui.Help.HideVessel.Filled=潜行时§b右键§7坑底以制作烹饪坑.
+gui.Help.HideVessel.Empty=挂在§e晾干架§7上晾干成生皮包.
 gui.Units=单位
 gui.Empty=空
 gui.Solidified=凝固
@@ -1529,11 +1670,22 @@ gui.plans.board2=木板
 gui.plans.shaft=木杆
 gui.plans.shaft2=木杆
 gui.plans.paddle=桨板
+gui.plans.spear=矛
 gui.plans.mallet=木锤
 gui.plans.scutchingKnife=打麻刀
 gui.plans.combPaddle=梳栉
+gui.plans.shovel=铲
+gui.plans.fireBoard=取火板
 gui.plans.needle=针
 gui.plans.knifeHead=刀刃
+gui.plans.diggingStick=掘土棒
+gui.plans.boneSmoother=骨磨光器
+gui.plans.pressureFlaker=压剥器
+gui.plans.flintCore=燧石芯
+gui.plans.flintHandAxe=燧石手斧
+gui.plans.flintKnifeBladeA=燧石刀刃
+gui.plans.flintKnifeBladeB=燧石刀刃
+gui.plans.flintKnifeBlade2=燧石刀刃
 gui.Hours=小时
 gui.HoursRemaining=剩余小时
 gui.Seconds=秒
@@ -1544,15 +1696,16 @@ gui.Wedges=楔子
 gui.QuarryReady=可以开采
 gui.Carving=雕刻中
 gui.Quarrying=采石
-gui.Seasoning=风干中
+gui.Seasoning=风干
 gui.Cooking=烹饪
 gui.Fuel=燃料
-gui.Drying=风干中
+gui.Drying=晾干
 gui.Drying.requirements.wet=潮湿
 gui.Drying.requirements.warm=温暖
 gui.Drying.requirements.cover=遮挡
 gui.Drying.requirements.freezing=冰冻
-gui.KindlingQuality=火种品质
+gui.Drying.requirements.smoke=烟熏
+gui.Kindling=引火物
 gui.ChoppingBlock=柴墩
 gui.SaddleQuern=手推磨
 gui.StonePress=原始压机
@@ -1567,12 +1720,12 @@ gui.CookingHeatLevel.None=无热量
 gui.CookingHeatLevel.Low=低热量
 gui.CookingHeatLevel.Medium=中热量
 gui.CookingHeatLevel.High=高热量
-gui.SeedCultivation=可以培养成
-gui.SeedAutumnSowing=可以在§e秋天§r播种
+gui.SeedCultivation=可以培养成§e
+gui.SeedAutumnSowing=可以在§e秋天§7播种
 gui.SeedWaterDistance=水源距离: §e
 gui.SeedGrowTemperature=生长温度: §e
-gui.SeedRequiresLadder=需要§e梯子§r才能种植
-gui.SeedRequiresPole=需要§e木杆§r才能种植
+gui.SeedRequiresLadder=需要§e梯子§7才能种植
+gui.SeedRequiresPole=需要§e木杆§7才能种植
 gui.seeds.failedPole=需要木杆才能让它生长
 gui.ScrewPress=螺旋压力机
 gui.Input=输入
@@ -1588,6 +1741,25 @@ gui.Handwork=手工
 gui.Carding=梳理
 gui.Heckling=梳麻
 gui.Woodworking=木工
+gui.Threshing=脱粒
+gui.firepit.noKindling=火堆需要引火物才能点燃
+gui.tinder.smoldering=阴燃
+gui.tinder.spent=已用尽
+gui.skin.amount=重量
+gui.skin.decay=腐烂
+gui.skin.hairDamageWarning=腐烂即将损坏毛发.
+gui.skin.hairDamageWarning2=建议熏制防腐.
+gui.skin.hairDamaged=毛发已因腐烂受损.
+gui.skin.hairDamaged2=去毛后可制成生皮或皮革.
+gui.animal.growth=成长
+gui.animal.size=体型
+gui.animal.strength=力量
+gui.animal.growthVeryYoung=非常年幼
+gui.animal.growthYoung=年幼
+gui.animal.growthAlmostAdult=接近成年
+gui.animal.average=平均
+gui.animal.aboveAverage=高于平均
+gui.animal.belowAverage=低于平均
 
 key.BidsToolMode=循环工具模式
 
@@ -1598,13 +1770,13 @@ achievement.bidsStoneAdze.desc=制作一个石锛，因为你还没有完全结�
 achievement.bidsBark=树皮!
 achievement.bidsBark.desc=用石锛从原木上剥皮
 achievement.bidsBarkCordage=有用的树皮
-achievement.bidsBarkCordage.desc=用在晒衣架上风干过的树皮纤维制作树皮绳
+achievement.bidsBarkCordage.desc=用在晾干架上风干过的树皮纤维制作树皮绳
 achievement.bidsBarkRope=索匠
 achievement.bidsBarkRope.desc=用树皮绳制作绳子
 achievement.bidsStoneDrill=采石时间到!
 achievement.bidsStoneDrill.desc=制作一把采石钻
 achievement.bidsRoughStone=血、汗、泪!
-achievement.bidsRoughStone.desc=使用采石钻与锲子开采出粗糙沉积岩
+achievement.bidsRoughStone.desc=使用采石钻与楔子开采出粗糙沉积岩
 achievement.bidsMetalDrill=不仅仅是沉积岩
 achievement.bidsMetalDrill.desc=制作一把金属采石钻
 achievement.bidsHardQuern=来之不易
@@ -1654,3 +1826,4 @@ stat.bidsMilkMilked=挤奶量
 stat.bidsButterChurned=黄油产量
 stat.bidsMaterialScraped=材料刮削数
 stat.bidsMaterialSpun=材料纺线数
+stat.bidsFiresStarted=生火次数
